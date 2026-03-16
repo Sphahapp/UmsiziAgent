@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "UMSIZI Sidebar",
+  "version": "1.0",
+  "description": "Cyber-African AI Assistant Sidebar",
+  "permissions": ["sidePanel"],
+  "action": {
+    "default_title": "Open UMSIZI"
+  },
+  "side_panel": {
+    "default_path": "sidebar.html"
+  },
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}
